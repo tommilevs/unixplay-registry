@@ -1,6 +1,6 @@
 {
   "schema": "playkeen/registry-v1",
-  "generated_at": "2026-12-10T03:02:00.101Z",
+  "generated_at": "2026-12-10T22:44:33.366Z",
   "apps": [
     {
       "id": "keenplay-3x-ui",
@@ -63,16 +63,16 @@
     {
       "id": "nfqws-keenetic-web",
       "name": "NFQWS Web UI for Keenetic",
-      "version": "3.1.2",
+      "version": "3.1.3",
       "type": "opkg",
       "source": "github-curated",
       "verified": true,
       "package_name": "nfqws-keenetic-web",
       "repository": "https://github.com/nfqws/nfqws-keenetic-web",
-      "release": "v3.1.2",
-      "release_url": "https://github.com/nfqws/nfqws-keenetic-web/releases/tag/v3.1.2",
-      "package_url": "https://github.com/nfqws/nfqws-keenetic-web/releases/download/v3.1.2/nfqws-keenetic-web_3.1.2_all_entware.ipk",
-      "sha256": "7593db7b24467b6ca4b8f2f34da25e9321cd0fa1640b80a23f815203832fe8cf",
+      "release": "v3.1.3",
+      "release_url": "https://github.com/nfqws/nfqws-keenetic-web/releases/tag/v3.1.3",
+      "package_url": "https://github.com/nfqws/nfqws-keenetic-web/releases/download/v3.1.3/nfqws-keenetic-web_3.1.3_all_entware.ipk",
+      "sha256": "b4436dc11c17e40f688b1d1ea038d8df8e3cd80e00037d665fb6441420411aac",
       "architectures": [
         "arm64",
         "arm",
@@ -90,16 +90,16 @@
     {
       "id": "nfqws2-keenetic",
       "name": "NFQWS2 for Keenetic",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "type": "opkg",
       "source": "github-curated",
       "verified": true,
       "package_name": "nfqws2-keenetic",
       "repository": "https://github.com/nfqws/nfqws2-keenetic",
-      "release": "v1.5.2",
-      "release_url": "https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.5.2",
-      "package_url": "https://github.com/nfqws/nfqws2-keenetic/releases/download/v1.5.2/nfqws2-keenetic_1.5.2_all_entware.ipk",
-      "sha256": "2e62544034d27a41dadd5b38eba258e240fc62188be81ed6c0ca982498dffeea",
+      "release": "v1.5.3",
+      "release_url": "https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.5.3",
+      "package_url": "https://github.com/nfqws/nfqws2-keenetic/releases/download/v1.5.3/nfqws2-keenetic_1.5.3_all_entware.ipk",
+      "sha256": "7756ed950e9ad285d4f2434217d435596244b298ffa3db7b004dc2b1f8a4c195",
       "architectures": [
         "arm64",
         "arm",
