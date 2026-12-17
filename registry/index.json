@@ -1,6 +1,6 @@
 {
   "schema": "playkeen/registry-v1",
-  "generated_at": "2026-12-17T13:06:09.334Z",
+  "generated_at": "2026-12-17T22:06:05.997Z",
   "apps": [
     {
       "id": "keenplay-3x-ui",
@@ -90,16 +90,16 @@
     {
       "id": "nfqws2-keenetic",
       "name": "NFQWS2 for Keenetic",
-      "version": "1.5.4",
+      "version": "1.6.1",
       "type": "opkg",
       "source": "github-curated",
       "verified": true,
       "package_name": "nfqws2-keenetic",
       "repository": "https://github.com/nfqws/nfqws2-keenetic",
-      "release": "v1.5.4",
-      "release_url": "https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.5.4",
-      "package_url": "https://github.com/nfqws/nfqws2-keenetic/releases/download/v1.5.4/nfqws2-keenetic_1.5.4_all_entware.ipk",
-      "sha256": "c837602c4389911d80cdf3ae8465f0d8939d702cd5f853298fed77cc3cf01430",
+      "release": "v1.6.1",
+      "release_url": "https://github.com/nfqws/nfqws2-keenetic/releases/tag/v1.6.1",
+      "package_url": "https://github.com/nfqws/nfqws2-keenetic/releases/download/v1.6.1/nfqws2-keenetic_1.6.1_all_entware.ipk",
+      "sha256": "ce09a2446b870a8902614488e46b0e81d1e6ee5ba67e68bc7d75ce5524895bba",
       "architectures": [
         "arm64",
         "arm",
